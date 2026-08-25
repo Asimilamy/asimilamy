@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 # Hi there 👋 I'm Renandika Galih
 
 ## 🚀 About Me
-- Solo full‑stack developer & technical architect
+- Full‑stack Developer & Technical Architect
 - Passionate about scalable systems, clean architecture, and impactful digital projects
 
 ## 🛠️ Tech Stack
